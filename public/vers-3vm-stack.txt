@@ -1,0 +1,1 @@
+vers-3vm-stack: web + postgres + redis
