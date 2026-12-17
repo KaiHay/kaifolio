@@ -1,4 +1,5 @@
 import { BlogPosts } from 'app/components/posts'
+import { StackWidget } from 'app/components/stack-widget'
 
 export default function Page() {
   return (
@@ -6,6 +7,7 @@ export default function Page() {
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
         My Portfolio (Vers 3-VM PR Preview: Web + Postgres + Redis)
       </h1>
+      <StackWidget />
       <p className="mb-4">
         {`I'm a Vim enthusiast and tab advocate, finding unmatched efficiency in
         Vim's keystroke commands and tabs' flexibility for personal viewing
